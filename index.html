@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f9fc">
+  <meta name="description" content="Abdelrahman — Artificial Intelligence student and software developer. Explore projects, skills, and contact information.">
+  <title>Abdelrahman | AI Student & Developer</title>
+  <style>
+    :root{--bg:#f7f9fc;--surface:#fff;--ink:#172033;--muted:#68758b;--line:#e5eaf2;--blue:#2864dc;--cyan:#16a6b8;--soft:#eaf1ff;--shadow:0 18px 55px rgba(30,55,100,.09)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:850;letter-spacing:-.04em;font-size:1.25rem}.brand span{color:var(--blue)}.navlinks{display:flex;gap:27px;color:var(--muted);font-size:.93rem}.navlinks a:hover{color:var(--blue)}
+    .hero{padding:94px 0 90px;display:grid;grid-template-columns:1.45fr .75fr;gap:55px;align-items:center}.eyebrow{display:inline-flex;gap:9px;align-items:center;padding:7px 13px;border:1px solid #dbe6fb;border-radius:99px;background:#fff;color:var(--blue);font-size:.82rem;font-weight:700}.dot{width:8px;height:8px;border-radius:50%;background:#25b88a;box-shadow:0 0 0 4px #e2f7ef}
+    h1{font-size:clamp(2.7rem,6vw,4.7rem);line-height:1.08;letter-spacing:-.065em;margin:23px 0 18px}h1 span{background:linear-gradient(100deg,var(--blue),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}.lead{font-size:1.12rem;color:var(--muted);max-width:650px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:12px;font-weight:750;border:1px solid var(--line);transition:.2s}.btn.primary{background:var(--blue);color:white;border-color:var(--blue);box-shadow:0 9px 22px #2864dc35}.btn:hover{transform:translateY(-3px)}.btn.secondary{background:#fff}
+    .profile-card{background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:27px;box-shadow:var(--shadow);position:relative;overflow:hidden}.profile-card:before{content:"";position:absolute;width:190px;height:190px;border-radius:50%;background:#eaf1ff;right:-85px;top:-95px}.monogram{width:88px;height:88px;border-radius:24px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:grid;place-items:center;color:white;font-size:2rem;font-weight:900;position:relative}.profile-card h2{margin:19px 0 2px;font-size:1.35rem}.profile-card p{color:var(--muted);margin:0}.mini{display:flex;justify-content:space-between;border-top:1px solid var(--line);margin-top:22px;padding-top:17px;font-size:.9rem}.mini strong{color:var(--blue)}
+    section{padding:65px 0}.section-head{margin-bottom:28px}.kicker{color:var(--blue);font-size:.78rem;font-weight:850;letter-spacing:.13em;text-transform:uppercase}.section-head h2{font-size:clamp(2rem,4vw,2.65rem);letter-spacing:-.045em;margin:5px 0}.section-head p{color:var(--muted);margin:0;max-width:650px}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}.panel,.project,.skillbox{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:25px;box-shadow:0 8px 28px rgba(30,55,100,.04)}.panel p{color:var(--muted);margin:0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:13px}.fact{padding:16px;background:#f7f9fe;border-radius:14px}.fact small{display:block;color:var(--muted)}.fact strong{font-size:.98rem}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{display:flex;flex-direction:column;min-height:245px;transition:.22s}.project:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.project-top{display:flex;justify-content:space-between;align-items:center}.project-icon{width:45px;height:45px;border-radius:13px;background:var(--soft);display:grid;place-items:center;font-size:1.25rem}.tag{font-size:.73rem;color:var(--blue);font-weight:800;background:#edf3ff;padding:5px 9px;border-radius:99px}.project h3{margin:17px 0 6px;font-size:1.2rem}.project p{margin:0;color:var(--muted);font-size:.94rem}.tech{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0}.tech span{font-size:.75rem;color:#53627b;background:#f2f5fa;padding:5px 9px;border-radius:7px}.project a{margin-top:auto;color:var(--blue);font-weight:800;font-size:.9rem}
+    .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skillbox h3{margin:0 0 13px}.chips{display:flex;gap:8px;flex-wrap:wrap}.chips span{background:#f1f5fc;border:1px solid #e7edf7;padding:7px 10px;border-radius:9px;font-size:.85rem;color:#44516a}
+    .contact{background:linear-gradient(120deg,#173f9e,#176eaa);border-radius:26px;padding:38px;color:white;display:flex;justify-content:space-between;gap:25px;align-items:center}.contact h2{font-size:2rem;letter-spacing:-.04em;margin:0 0 5px}.contact p{color:#d9e7ff;margin:0}.contact .btn{background:white;color:#174ca9;border:0;white-space:nowrap}
+    footer{padding:30px 0;color:var(--muted);font-size:.86rem;display:flex;justify-content:space-between;gap:15px}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding:65px 0}.profile-card{max-width:440px}.about-grid,.skills{grid-template-columns:1fr 1fr}.navlinks{gap:13px}.contact{align-items:flex-start;flex-direction:column}}
+    @media(max-width:560px){.nav{height:auto;padding:20px 0;align-items:flex-start;gap:12px;flex-direction:column}.navlinks{flex-wrap:wrap;font-size:.85rem}.hero{padding:48px 0}.projects,.about-grid,.skills{grid-template-columns:1fr}section{padding:48px 0}.facts{grid-template-columns:1fr 1fr}.contact{padding:27px}.contact h2{font-size:1.65rem}footer{flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#">AB<span>.</span></a>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <div class="wrap hero">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> Open to learning & opportunities</div>
+        <h1>Hi, I'm<br><span>Abdelrahman.</span></h1>
+        <p class="lead">Artificial Intelligence student and aspiring software developer interested in building practical applications, exploring intelligent systems, and solving problems through code.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">Explore my work ↗</a>
+          <a class="btn secondary" href="https://www.linkedin.com/in/abdelrahman-yasser-89532b401/" target="_blank" rel="noreferrer">Connect on LinkedIn</a>
+        </div>
+      </div>
+      <aside class="profile-card">
+        <div class="monogram">AK</div>
+        <h2>Abdelrahman</h2>
+        <p>AI Student · Full-Stack Development</p>
+        <div class="mini"><span>Based in</span><strong>Egypt</strong></div>
+        <div class="mini"><span>University</span><strong>Benha National University</strong></div>
+        <div class="mini"><span>Focus</span><strong>AI & Software</strong></div>
+      </aside>
+    </div>
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">A little about me</div><h2>Curious by nature. Builder by practice.</h2></div>
+        <div class="about-grid">
+          <div class="panel"><p>I'm a Computer Science student at Benha National University, focusing on Artificial Intelligence and Machine Learning. I enjoy learning how software works from the fundamentals, turning ideas into working projects, and strengthening my problem-solving skills. I'm currently developing my experience in Python, Django, C++, algorithms, and web development.</p></div>
+          <div class="facts">
+            <div class="fact"><small>Education</small><strong>Computer Science</strong></div>
+            <div class="fact"><small>University</small><strong>Benha National University</strong></div>
+            <div class="fact"><small>Main interest</small><strong>AI & Machine Learning</strong></div>
+            <div class="fact"><small>Also interested in</small><strong>Robotics & Web Apps</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Selected work</div><h2>Projects I've been building</h2><p>A selection of practical projects that reflect what I'm learning and building.</p></div>
+        <div class="projects">
+          <article class="project">
+            <div class="project-top"><div class="project-icon">🛒</div><span class="tag">Web Development</span></div>
+            <h3>AI E-Commerce</h3><p>A Django-based e-commerce application featuring user authentication, product categories, shopping cart, checkout, orders, and reviews.</p>
+            <div class="tech"><span>Python</span><span>Django</span><span>PostgreSQL</span><span>HTML/CSS</span></div>
+            <a href="https://github.com/abdelrahman-ak/ai-ecommerce" target="_blank" rel="noreferrer">View repository ↗</a>
+          </article>
+          <article class="project">
+            <div class="project-top"><div class="project-icon">⭕</div><span class="tag">Artificial Intelligence</span></div>
+            <h3>XO Minimax</h3><p>A Tic-Tac-Toe game with an intelligent opponent powered by the Minimax algorithm and decision-making logic.</p>
+            <div class="tech"><span>Python</span><span>Minimax</span><span>Algorithms</span></div>
+            <a href="https://github.com/abdelrahman-ak/XO.Minimax" target="_blank" rel="noreferrer">View repository ↗</a>
+          </article>
+          <article class="project">
+            <div class="project-top"><div class="project-icon">🔢</div><span class="tag">Embedded Systems</span></div>
+            <h3>Bidirectional Visitor Counter</h3><p>An 8051 Assembly project that uses two IR sensors to track entry and exit direction and display the visitor count on an LCD.</p>
+            <div class="tech"><span>8051 Assembly</span><span>Microcontrollers</span><span>IR Sensors</span><span>LCD</span></div>
+            <a href="https://github.com/abdelrahman-ak" target="_blank" rel="noreferrer">More on GitHub ↗</a>
+          </article>
+          <article class="project">
+            <div class="project-top"><div class="project-icon">🧩</div><span class="tag">Problem Solving</span></div>
+            <h3>Algorithms & Data Structures</h3><p>Continuously practicing core programming concepts, sorting algorithms, linked lists, and structured problem solving.</p>
+            <div class="tech"><span>C++</span><span>Python</span><span>Data Structures</span><span>Algorithms</span></div>
+            <a href="https://github.com/abdelrahman-ak" target="_blank" rel="noreferrer">Explore GitHub ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">What I work with</div><h2>Skills & technologies</h2></div>
+        <div class="skills">
+          <div class="skillbox"><h3>Programming</h3><div class="chips"><span>Python</span><span>C++</span><span>Java</span></div></div>
+          <div class="skillbox"><h3>Web Development</h3><div class="chips"><span>Django</span><span>HTML</span><span>CSS</span></div></div>
+          <div class="skillbox"><h3>Tools & Databases</h3><div class="chips"><span>Git</span><span>GitHub</span><span>PostgreSQL</span><span>VS Code</span></div></div>
+          <div class="skillbox"><h3>Computer Science</h3><div class="chips"><span>Data Structures</span><span>Algorithms</span><span>OOP</span></div></div>
+          <div class="skillbox"><h3>Areas of Interest</h3><div class="chips"><span>Artificial Intelligence</span><span>Machine Learning</span><span>Robotics</span></div></div>
+          <div class="skillbox"><h3>Currently Learning</h3><div class="chips"><span>Advanced Python</span><span>AI Concepts</span><span>Full-Stack Development</span></div></div>
+        </div>
+      </div>
+    </section>
+    <section id="contact">
+      <div class="wrap contact">
+        <div><h2>Let's connect.</h2><p>Interested in technology, collaboration, internships, or learning opportunities? Find me here.</p></div>
+        <a class="btn" href="mailto:">Get in touch ↗</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>© <span id="year"></span> Abdelrahman. Built with care.</span><span><a href="https://github.com/abdelrahman-ak">GitHub</a> · <a href="https://www.linkedin.com/in/abdelrahman-yasser-89532b401/">LinkedIn</a></span></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
