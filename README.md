@@ -89,6 +89,8 @@ A Tic-Tac-Toe game built with Python using the
 
 ##  Connect With Me
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-0a7a72?style=for-the-badge&logo=googlechrome&logoColor=white)](https://3bdelrahmanyasser.github.io/3bdelrahmanyasser/)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelrahman-yasser-89532b401/)
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/3bdelrahmanyasser)
