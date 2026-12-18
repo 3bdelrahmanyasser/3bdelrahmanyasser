@@ -72,11 +72,11 @@ mindmap
 | [**AI E-Commerce**](https://github.com/3bdelrahmanyasser/ai-ecommerce) | Full online store: catalog, cart, checkout, orders, reviews and a custom admin dashboard | Django, PostgreSQL |
 | [**XO Minimax**](https://github.com/3bdelrahmanyasser/XO.Minimax) | Tic-Tac-Toe with three AI levels, where the hardest never loses | Python, Pygame |
 | **Skill Nova** | Course academy with one-time purchases, a bundle discount, bilingual UI and an admin panel | Next.js, Supabase |
-| **Connect Four AI** | Connect Four against Greedy, Minimax and Alpha-Beta opponents | Python, Tkinter |
-| **Visitor Counter** | Bidirectional room visitor counter on the 8051 with two IR sensors and an LCD | 8051 Assembly |
+| [**Connect Four AI**](https://github.com/3bdelrahmanyasser/Connect-four-AI) | Connect Four against Greedy, Minimax and Alpha-Beta opponents | Python, Tkinter |
+| [**Visitor Counter**](https://github.com/3bdelrahmanyasser/Visitor-Counter-8051) | Bidirectional room visitor counter on the 8051 with two IR sensors and an LCD | 8051 Assembly |
 | **PC Assistant** | Windows desktop manager with a local AI assistant, read-only by design | PySide6, SQLite, Ollama |
 
-> Skill Nova is a private repository. The others without links are not on GitHub yet; details are on my [portfolio](https://3bdelrahmanyasser.github.io/3bdelrahmanyasser/).
+> Skill Nova is a private repository. PC Assistant is not on GitHub yet. More details are on my [portfolio](https://3bdelrahmanyasser.github.io/3bdelrahmanyasser/).
 
 ### How the Minimax AI picks a move
 
