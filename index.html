@@ -1,123 +1,326 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f7f9fc">
-  <meta name="description" content="Abdelrahman — Artificial Intelligence student and software developer. Explore projects, skills, and contact information.">
-  <title>Abdelrahman | AI Student & Developer</title>
-  <style>
-    :root{--bg:#f7f9fc;--surface:#fff;--ink:#172033;--muted:#68758b;--line:#e5eaf2;--blue:#2864dc;--cyan:#16a6b8;--soft:#eaf1ff;--shadow:0 18px 55px rgba(30,55,100,.09)}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
-    .nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:850;letter-spacing:-.04em;font-size:1.25rem}.brand span{color:var(--blue)}.navlinks{display:flex;gap:27px;color:var(--muted);font-size:.93rem}.navlinks a:hover{color:var(--blue)}
-    .hero{padding:94px 0 90px;display:grid;grid-template-columns:1.45fr .75fr;gap:55px;align-items:center}.eyebrow{display:inline-flex;gap:9px;align-items:center;padding:7px 13px;border:1px solid #dbe6fb;border-radius:99px;background:#fff;color:var(--blue);font-size:.82rem;font-weight:700}.dot{width:8px;height:8px;border-radius:50%;background:#25b88a;box-shadow:0 0 0 4px #e2f7ef}
-    h1{font-size:clamp(2.7rem,6vw,4.7rem);line-height:1.08;letter-spacing:-.065em;margin:23px 0 18px}h1 span{background:linear-gradient(100deg,var(--blue),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}.lead{font-size:1.12rem;color:var(--muted);max-width:650px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:12px;font-weight:750;border:1px solid var(--line);transition:.2s}.btn.primary{background:var(--blue);color:white;border-color:var(--blue);box-shadow:0 9px 22px #2864dc35}.btn:hover{transform:translateY(-3px)}.btn.secondary{background:#fff}
-    .profile-card{background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:27px;box-shadow:var(--shadow);position:relative;overflow:hidden}.profile-card:before{content:"";position:absolute;width:190px;height:190px;border-radius:50%;background:#eaf1ff;right:-85px;top:-95px}.monogram{width:88px;height:88px;border-radius:24px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:grid;place-items:center;color:white;font-size:2rem;font-weight:900;position:relative}.profile-card h2{margin:19px 0 2px;font-size:1.35rem}.profile-card p{color:var(--muted);margin:0}.mini{display:flex;justify-content:space-between;border-top:1px solid var(--line);margin-top:22px;padding-top:17px;font-size:.9rem}.mini strong{color:var(--blue)}
-    section{padding:65px 0}.section-head{margin-bottom:28px}.kicker{color:var(--blue);font-size:.78rem;font-weight:850;letter-spacing:.13em;text-transform:uppercase}.section-head h2{font-size:clamp(2rem,4vw,2.65rem);letter-spacing:-.045em;margin:5px 0}.section-head p{color:var(--muted);margin:0;max-width:650px}
-    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}.panel,.project,.skillbox{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:25px;box-shadow:0 8px 28px rgba(30,55,100,.04)}.panel p{color:var(--muted);margin:0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:13px}.fact{padding:16px;background:#f7f9fe;border-radius:14px}.fact small{display:block;color:var(--muted)}.fact strong{font-size:.98rem}
-    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{display:flex;flex-direction:column;min-height:245px;transition:.22s}.project:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.project-top{display:flex;justify-content:space-between;align-items:center}.project-icon{width:45px;height:45px;border-radius:13px;background:var(--soft);display:grid;place-items:center;font-size:1.25rem}.tag{font-size:.73rem;color:var(--blue);font-weight:800;background:#edf3ff;padding:5px 9px;border-radius:99px}.project h3{margin:17px 0 6px;font-size:1.2rem}.project p{margin:0;color:var(--muted);font-size:.94rem}.tech{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0}.tech span{font-size:.75rem;color:#53627b;background:#f2f5fa;padding:5px 9px;border-radius:7px}.project a{margin-top:auto;color:var(--blue);font-weight:800;font-size:.9rem}
-    .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skillbox h3{margin:0 0 13px}.chips{display:flex;gap:8px;flex-wrap:wrap}.chips span{background:#f1f5fc;border:1px solid #e7edf7;padding:7px 10px;border-radius:9px;font-size:.85rem;color:#44516a}
-    .contact{background:linear-gradient(120deg,#173f9e,#176eaa);border-radius:26px;padding:38px;color:white;display:flex;justify-content:space-between;gap:25px;align-items:center}.contact h2{font-size:2rem;letter-spacing:-.04em;margin:0 0 5px}.contact p{color:#d9e7ff;margin:0}.contact .btn{background:white;color:#174ca9;border:0;white-space:nowrap}
-    footer{padding:30px 0;color:var(--muted);font-size:.86rem;display:flex;justify-content:space-between;gap:15px}
-    @media(max-width:800px){.hero{grid-template-columns:1fr;padding:65px 0}.profile-card{max-width:440px}.about-grid,.skills{grid-template-columns:1fr 1fr}.navlinks{gap:13px}.contact{align-items:flex-start;flex-direction:column}}
-    @media(max-width:560px){.nav{height:auto;padding:20px 0;align-items:flex-start;gap:12px;flex-direction:column}.navlinks{flex-wrap:wrap;font-size:.85rem}.hero{padding:48px 0}.projects,.about-grid,.skills{grid-template-columns:1fr}section{padding:48px 0}.facts{grid-template-columns:1fr 1fr}.contact{padding:27px}.contact h2{font-size:1.65rem}footer{flex-direction:column}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdelrahman Yasser portfolio</title>
+<meta name="description" content="Portfolio of Abdelrahman Yasser, AI student and Python developer: Django, Minimax game agents and 8051 embedded projects.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+/* Layout: left-aligned editorial column; hero pairs the thesis with a playable Minimax board; projects as ruled rows, not cards. */
+:root{
+  --bg:#eef1f0; --surface:#f8faf9; --ink:#121a19; --muted:#55645f; --line:#d3dbd8;
+  --accent:#0a7a72; --accent-ink:#ffffff; --x:#0a7a72; --o:#d2573b; --win:#e8f3f1;
+  --display:"Space Grotesk",ui-sans-serif,system-ui,sans-serif;
+  --body:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0e1514; --surface:#151e1d; --ink:#e8efed; --muted:#93a39e; --line:#26332f;
+  --accent:#43d3c5; --accent-ink:#06211e; --x:#43d3c5; --o:#ff8a6b; --win:#1a2c29; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e1514; --surface:#151e1d; --ink:#e8efed; --muted:#93a39e; --line:#26332f;
+  --accent:#43d3c5; --accent-ink:#06211e; --x:#43d3c5; --o:#ff8a6b; --win:#1a2c29; color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.65;
+  padding-block:0;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto}
+.mono{font-family:var(--mono);font-size:.78rem;letter-spacing:.04em;color:var(--muted)}
+header.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:22px;flex-wrap:wrap}
+.brand{font-family:var(--display);font-weight:700;font-size:1.1rem;text-decoration:none}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{font-size:.9rem;color:var(--muted);text-decoration:none}
+nav a:hover,nav a:focus-visible{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:56px;align-items:center;padding-block:56px 72px}
+.hero h1{font-family:var(--display);font-weight:700;font-size:clamp(2.5rem,6.4vw,4.6rem);line-height:1.02;letter-spacing:-.035em;margin:14px 0 20px;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.lead{max-width:56ch;color:var(--muted);font-size:1.08rem;margin:0 0 28px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 18px;border-radius:8px;font-weight:600;font-size:.92rem;text-decoration:none;border:1px solid var(--line);background:var(--surface)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn:hover{transform:translateY(-2px)}
+.btn{transition:transform .15s}
+
+.board-wrap{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px}
+.board{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:12px 0}
+.cell{aspect-ratio:1;border:0;border-radius:8px;background:var(--bg);font-family:var(--display);font-weight:700;font-size:clamp(2rem,7vw,2.8rem);cursor:pointer;color:var(--ink);padding:0}
+.cell:hover:not(:disabled){background:var(--win)}
+.cell.x{color:var(--x)} .cell.o{color:var(--o)} .cell.w{background:var(--win)}
+.cell:disabled{cursor:default}
+.board-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.board-foot button{font:inherit;font-size:.82rem;background:none;border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:5px 10px;cursor:pointer}
+#status{font-size:.88rem;min-height:1.5em;margin:0}
+
+section{padding-block:64px;border-top:1px solid var(--line)}
+.sec-head{display:grid;grid-template-columns:minmax(0,.35fr) minmax(0,1fr);gap:40px;margin-bottom:32px}
+.sec-head h2{font-family:var(--display);font-size:clamp(1.7rem,3.4vw,2.3rem);letter-spacing:-.025em;line-height:1.1;margin:0;text-wrap:balance}
+
+.proj{display:grid;grid-template-columns:minmax(0,.35fr) minmax(0,1fr);gap:40px;padding-block:30px;border-top:1px solid var(--line)}
+.proj:first-of-type{border-top:0;padding-top:0}
+.proj h3{font-family:var(--display);font-size:1.4rem;margin:0 0 8px;letter-spacing:-.015em}
+.proj p{margin:0 0 14px;color:var(--muted);max-width:62ch}
+.facts{margin:0 0 16px;padding:0;list-style:none;display:grid;gap:6px;font-size:.93rem;max-width:62ch}
+.facts li{padding-left:18px;position:relative}
+.facts li:before{content:"";position:absolute;left:0;top:.7em;width:8px;height:2px;background:var(--accent)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;padding:0;list-style:none}
+.tags li{font-family:var(--mono);font-size:.74rem;padding:3px 9px;border:1px solid var(--line);border-radius:5px;background:var(--surface)}
+.status{display:inline-block;font-family:var(--mono);font-size:.74rem;padding:3px 9px;border-radius:5px;background:var(--win);color:var(--accent);margin-bottom:10px}
+.link{font-weight:600;color:var(--accent);text-decoration:none;font-size:.92rem}
+.link:hover{text-decoration:underline}
+
+.skills{display:grid;gap:0}
+.skills div{display:grid;grid-template-columns:minmax(0,.35fr) minmax(0,1fr);gap:40px;padding-block:16px;border-top:1px solid var(--line)}
+.skills div:first-child{border-top:0;padding-top:0}
+.skills dt{font-family:var(--display);font-weight:600}
+.skills dd{margin:0;color:var(--muted)}
+
+.path{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.path li{display:grid;grid-template-columns:minmax(0,.35fr) minmax(0,1fr);gap:40px;padding-block:16px;border-top:1px solid var(--line)}
+.path li:first-child{border-top:0;padding-top:0}
+.path strong{font-family:var(--display)}
+.path span{display:block;color:var(--muted);font-size:.93rem}
+
+.contact{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.contact h2{font-family:var(--display);font-size:clamp(2rem,5vw,3.2rem);letter-spacing:-.035em;line-height:1.05;margin:0 0 10px}
+.contact p{margin:0;color:var(--muted);max-width:46ch}
+footer{padding-block:28px 40px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:780px){
+  .hero{grid-template-columns:minmax(0,1fr);gap:36px;padding-block:32px 52px}
+  .sec-head,.proj,.skills div,.path li{grid-template-columns:minmax(0,1fr);gap:8px}
+  section{padding-block:48px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
 </head>
 <body>
-  <header class="wrap nav">
-    <a class="brand" href="#">AB<span>.</span></a>
-    <nav class="navlinks" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#top">Abdelrahman Yasser</a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a><a href="#skills">Skills</a><a href="#path">Path</a><a href="#contact">Contact</a>
     </nav>
   </header>
-  <main>
-    <div class="wrap hero">
+
+  <main id="top">
+    <div class="hero">
       <div>
-        <div class="eyebrow"><span class="dot"></span> Open to learning & opportunities</div>
-        <h1>Hi, I'm<br><span>Abdelrahman.</span></h1>
-        <p class="lead">Artificial Intelligence student and aspiring software developer interested in building practical applications, exploring intelligent systems, and solving problems through code.</p>
+        <span class="mono">B.Sc. Computer Science · Artificial Intelligence · Benha National University</span>
+        <h1>I build software that <em>makes decisions</em>.</h1>
+        <p class="lead">AI student and Python developer. I write Django back ends, game-playing agents that search with Minimax, and low-level code for the 8051 microcontroller. Each project here is one I built end to end.</p>
         <div class="actions">
-          <a class="btn primary" href="#projects">Explore my work ↗</a>
-          <a class="btn secondary" href="https://www.linkedin.com/in/abdelrahman-yasser-89532b401/" target="_blank" rel="noreferrer">Connect on LinkedIn</a>
+          <a class="btn primary" href="#work">See the projects</a>
+          <a class="btn" href="https://github.com/abdelrahman-ak" target="_blank" rel="noreferrer">GitHub profile</a>
+          <a class="btn" href="https://www.linkedin.com/in/abdelrahman-yasser-89532b401/" target="_blank" rel="noreferrer">LinkedIn</a>
         </div>
       </div>
-      <aside class="profile-card">
-        <div class="monogram">AK</div>
-        <h2>Abdelrahman</h2>
-        <p>AI Student · Full-Stack Development</p>
-        <div class="mini"><span>Based in</span><strong>Egypt</strong></div>
-        <div class="mini"><span>University</span><strong>Benha National University</strong></div>
-        <div class="mini"><span>Focus</span><strong>AI & Software</strong></div>
+      <aside class="board-wrap" aria-label="Playable Tic-Tac-Toe against a Minimax opponent">
+        <span class="mono">Try it: Minimax opponent, you play X</span>
+        <div class="board" id="board"></div>
+        <div class="board-foot">
+          <p id="status" aria-live="polite">Your move.</p>
+          <button type="button" id="reset">New game</button>
+        </div>
       </aside>
     </div>
-    <section id="about">
-      <div class="wrap">
-        <div class="section-head"><div class="kicker">A little about me</div><h2>Curious by nature. Builder by practice.</h2></div>
-        <div class="about-grid">
-          <div class="panel"><p>I'm a Computer Science student at Benha National University, focusing on Artificial Intelligence and Machine Learning. I enjoy learning how software works from the fundamentals, turning ideas into working projects, and strengthening my problem-solving skills. I'm currently developing my experience in Python, Django, C++, algorithms, and web development.</p></div>
-          <div class="facts">
-            <div class="fact"><small>Education</small><strong>Computer Science</strong></div>
-            <div class="fact"><small>University</small><strong>Benha National University</strong></div>
-            <div class="fact"><small>Main interest</small><strong>AI & Machine Learning</strong></div>
-            <div class="fact"><small>Also interested in</small><strong>Robotics & Web Apps</strong></div>
-          </div>
+
+    <section id="work">
+      <div class="sec-head"><span class="mono">Selected projects</span><h2>Things I have built and shipped</h2></div>
+
+      <article class="proj">
+        <div><span class="mono">Web · Django</span></div>
+        <div>
+          <h3>AI E-Commerce</h3>
+          <p>A full online store with a customer side and an admin side, deployable to a hosted PostgreSQL database.</p>
+          <ul class="facts">
+            <li>Catalog with categories, product pages and image uploads</li>
+            <li>Session-based cart, quantity updates, checkout and order history</li>
+            <li>Registration, login and product reviews</li>
+            <li>Custom admin dashboard to add, edit and delete products and manage orders</li>
+          </ul>
+          <ul class="tags"><li>Python</li><li>Django</li><li>PostgreSQL</li><li>SQLite (local)</li><li>WhiteNoise</li><li>Gunicorn</li></ul>
+          <a class="link" href="https://github.com/abdelrahman-ak/ai-ecommerce" target="_blank" rel="noreferrer">View repository ↗</a>
         </div>
-      </div>
-    </section>
-    <section id="projects">
-      <div class="wrap">
-        <div class="section-head"><div class="kicker">Selected work</div><h2>Projects I've been building</h2><p>A selection of practical projects that reflect what I'm learning and building.</p></div>
-        <div class="projects">
-          <article class="project">
-            <div class="project-visual visual-shop"><span>SHOP / 01</span></div><div class="project-top"><div class="project-icon">🛒</div><span class="tag">Web Development</span></div>
-            <h3>AI E-Commerce</h3><p>A Django-based e-commerce application featuring user authentication, product categories, shopping cart, checkout, orders, and reviews.</p>
-            <div class="tech"><span>Python</span><span>Django</span><span>PostgreSQL</span><span>HTML/CSS</span></div>
-            <a href="https://github.com/abdelrahman-ak/ai-ecommerce" target="_blank" rel="noreferrer">View repository ↗</a>
-          </article>
-          <article class="project">
-            <div class="project-visual visual-ai"><span>AI / PLAY</span></div><div class="project-top"><div class="project-icon">⭕</div><span class="tag">Artificial Intelligence</span></div>
-            <h3>XO Minimax</h3><p>A Tic-Tac-Toe game with an intelligent opponent powered by the Minimax algorithm and decision-making logic.</p>
-            <div class="tech"><span>Python</span><span>Minimax</span><span>Algorithms</span></div>
-            <a href="https://github.com/abdelrahman-ak/XO.Minimax" target="_blank" rel="noreferrer">View repository ↗</a>
-          </article>
-          <article class="project">
-            <div class="project-visual visual-8051"><span>8051 / LCD</span></div><div class="project-top"><div class="project-icon">🔢</div><span class="tag">Embedded Systems</span></div>
-            <h3>Bidirectional Visitor Counter</h3><p>An 8051 Assembly project that uses two IR sensors to track entry and exit direction and display the visitor count on an LCD.</p>
-            <div class="tech"><span>8051 Assembly</span><span>Microcontrollers</span><span>IR Sensors</span><span>LCD</span></div>
-            <a href="https://github.com/abdelrahman-ak" target="_blank" rel="noreferrer">More on GitHub ↗</a>
-          </article>
-          <article class="project">
-            <div class="project-visual visual-code"><span>C++ / DSA</span></div><div class="project-top"><div class="project-icon">🧩</div><span class="tag">Problem Solving</span></div>
-            <h3>Algorithms & Data Structures</h3><p>Continuously practicing core programming concepts, sorting algorithms, linked lists, and structured problem solving.</p>
-            <div class="tech"><span>C++</span><span>Python</span><span>Data Structures</span><span>Algorithms</span></div>
-            <a href="https://github.com/abdelrahman-ak" target="_blank" rel="noreferrer">Explore GitHub ↗</a>
-          </article>
+      </article>
+
+      <article class="proj">
+        <div><span class="mono">AI · Game search</span></div>
+        <div>
+          <h3>XO Minimax</h3>
+          <p>Tic-Tac-Toe with an AI opponent that searches every possible game with the Minimax algorithm. The board in the header runs the same idea.</p>
+          <ul class="facts">
+            <li>Easy, Medium and Hard levels, where Hard is full Minimax and never loses</li>
+            <li>Win, lose and draw detection with a highlighted winning line</li>
+            <li>Running scoreboard and an animated, glowing interface built from scratch in Pygame</li>
+          </ul>
+          <ul class="tags"><li>Python</li><li>Pygame</li><li>Minimax</li></ul>
+          <a class="link" href="https://github.com/abdelrahman-ak/XO.Minimax" target="_blank" rel="noreferrer">View repository ↗</a>
         </div>
-      </div>
+      </article>
+
+      <article class="proj">
+        <div><span class="mono">AI · Game search</span></div>
+        <div>
+          <h3>Connect Four AI</h3>
+          <p>A Connect Four game with a desktop interface, played against AI opponents of different strengths.</p>
+          <ul class="facts">
+            <li>Three agents: Greedy, Minimax and Minimax with Alpha-Beta pruning</li>
+            <li>Alpha-Beta pruning skips branches that cannot change the result, so the same search runs faster</li>
+          </ul>
+          <ul class="tags"><li>Python</li><li>Tkinter</li><li>Alpha-Beta</li></ul>
+        </div>
+      </article>
+
+      <article class="proj">
+        <div><span class="mono">Embedded · Assembly</span></div>
+        <div>
+          <h3>Bidirectional Room Visitor Counter</h3>
+          <p>An 8051 microcontroller project that counts people entering and leaving a room, using two sensors to tell the direction.</p>
+          <ul class="facts">
+            <li>Written in 8051 assembly, built with Keil and simulated in EdSim51</li>
+            <li>Two IR sensors decide entry or exit by the order they trigger</li>
+            <li>Live count shown on an LCD</li>
+          </ul>
+          <ul class="tags"><li>8051 Assembly</li><li>Keil</li><li>EdSim51</li><li>IR sensors</li><li>LCD</li></ul>
+        </div>
+      </article>
+
+      <article class="proj">
+        <div><span class="mono">Desktop · Local AI</span></div>
+        <div>
+          <span class="status">In progress</span>
+          <h3>PC Assistant</h3>
+          <p>A Windows desktop manager with a local AI assistant. It starts read-only, so it can inspect the machine before it is ever allowed to change anything.</p>
+          <ul class="tags"><li>Python</li><li>PySide6</li><li>SQLite</li><li>Ollama</li></ul>
+        </div>
+      </article>
+
+      <article class="proj">
+        <div><span class="mono">Web · Supabase</span></div>
+        <div>
+          <span class="status">In progress</span>
+          <h3>Skill Nova</h3>
+          <p>An online course academy that sells video courses in programming, graphic design, AI and more.</p>
+          <ul class="facts">
+            <li>Each course is a one-time purchase with lifetime access, plus an all-courses bundle whose discount can be changed without editing code</li>
+            <li>Courses added later stay locked, even for bundle buyers</li>
+            <li>Arabic and English interface, switched from a settings page</li>
+            <li>Admin panel to upload course videos, stored on Supabase</li>
+          </ul>
+          <ul class="tags"><li>Supabase</li><li>Bilingual UI</li><li>Admin panel</li></ul>
+        </div>
+      </article>
+
+      <article class="proj">
+        <div><span class="mono">Systems analysis · Team</span></div>
+        <div>
+          <h3>Clinic Appointment Management System</h3>
+          <p>Data flow diagrams for a private medical clinic, drawn with a team for a Systems Analysis and Design course.</p>
+          <ul class="facts">
+            <li>Context diagram, Level 0 and a Level 1 breakdown of the Manage Appointments process</li>
+            <li>External entities: Patient, Receptionist, Doctor and Clinic Administration</li>
+            <li>Based on the team's System Request Form: booking, cancelling, double-booking prevention and appointment reports</li>
+          </ul>
+          <ul class="tags"><li>DFD</li><li>Use cases</li><li>draw.io</li></ul>
+        </div>
+      </article>
     </section>
+
     <section id="skills">
-      <div class="wrap">
-        <div class="section-head"><div class="kicker">What I work with</div><h2>Skills & technologies</h2></div>
-        <div class="skills">
-          <div class="skillbox"><h3>Programming</h3><div class="chips"><span>Python</span><span>C++</span><span>Java</span></div></div>
-          <div class="skillbox"><h3>Web Development</h3><div class="chips"><span>Django</span><span>HTML</span><span>CSS</span></div></div>
-          <div class="skillbox"><h3>Tools & Databases</h3><div class="chips"><span>Git</span><span>GitHub</span><span>PostgreSQL</span><span>VS Code</span></div></div>
-          <div class="skillbox"><h3>Computer Science</h3><div class="chips"><span>Data Structures</span><span>Algorithms</span><span>OOP</span></div></div>
-          <div class="skillbox"><h3>Areas of Interest</h3><div class="chips"><span>Artificial Intelligence</span><span>Machine Learning</span><span>Robotics</span></div></div>
-          <div class="skillbox"><h3>Currently Learning</h3><div class="chips"><span>Advanced Python</span><span>AI Concepts</span><span>Full-Stack Development</span></div></div>
-        </div>
-      </div>
+      <div class="sec-head"><span class="mono">Toolbox</span><h2>What I work with</h2></div>
+      <dl class="skills">
+        <div><dt>Languages</dt><dd>Python, C++, Java, 8051 Assembly, HTML, CSS</dd></div>
+        <div><dt>Back end</dt><dd>Django, PostgreSQL, SQLite, Supabase</dd></div>
+        <div><dt>AI and algorithms</dt><dd>Minimax, Alpha-Beta pruning, Greedy search, Data Structures, local LLMs with Ollama</dd></div>
+        <div><dt>Analysis and design</dt><dd>Data flow diagrams, use cases, system requirements</dd></div>
+        <div><dt>Tools</dt><dd>Git, GitHub, VS Code, Keil, EdSim51, draw.io</dd></div>
+      </dl>
     </section>
+
+    <section id="path">
+      <div class="sec-head"><span class="mono">Background</span><h2>Where I am learning</h2></div>
+      <ul class="path">
+        <li><strong>2023 to now</strong><div><strong>B.Sc. Computer Science, Artificial Intelligence</strong><span>Benha National University</span></div></li>
+        <li><strong>Training</strong><div><strong>ITI and TechTrek</strong><span>Training programs alongside university</span></div></li>
+        <li><strong>Now</strong><div><strong>Building, and looking for online work</strong><span>Freelance and remote software projects</span></div></li>
+      </ul>
+    </section>
+
     <section id="contact">
-      <div class="wrap contact">
-        <div><h2>Let's connect.</h2><p>Interested in technology, collaboration, internships, or learning opportunities? Find me here.</p></div>
-        <a class="btn" href="https://www.linkedin.com/in/abdelrahman-yasser-89532b401/" target="_blank" rel="noreferrer">Get in touch ↗</a>
+      <div class="contact">
+        <div>
+          <h2>Let's work together.</h2>
+          <p>For projects, freelance work or internships, message me on LinkedIn or look through the code on GitHub.</p>
+        </div>
+        <div class="actions">
+          <a class="btn primary" href="https://www.linkedin.com/in/abdelrahman-yasser-89532b401/" target="_blank" rel="noreferrer">Message on LinkedIn</a>
+          <a class="btn" href="https://github.com/abdelrahman-ak" target="_blank" rel="noreferrer">github.com/abdelrahman-ak</a>
+        </div>
       </div>
     </section>
   </main>
-  <footer class="wrap"><span>© <span id="year"></span> Abdelrahman. Built with care.</span><span><a href="https://github.com/abdelrahman-ak">GitHub</a> · <a href="https://www.linkedin.com/in/abdelrahman-yasser-89532b401/">LinkedIn</a></span></footer>
-  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+
+  <footer><span class="mono">© <span id="year">2026</span> Abdelrahman Yasser</span><span class="mono">Egypt</span></footer>
+</div>
+
+<script>
+(function(){
+  var LINES=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+  var boardEl=document.getElementById('board'),statusEl=document.getElementById('status');
+  var b,over;
+  function winner(s){for(var i=0;i<LINES.length;i++){var l=LINES[i];if(s[l[0]]&&s[l[0]]===s[l[1]]&&s[l[0]]===s[l[2]])return{p:s[l[0]],l:l};}return null;}
+  function full(s){return s.every(Boolean);}
+  function minimax(s,isO,depth){
+    var w=winner(s);
+    if(w)return w.p==='O'?10-depth:depth-10;
+    if(full(s))return 0;
+    var best=isO?-99:99;
+    for(var i=0;i<9;i++){if(!s[i]){s[i]=isO?'O':'X';var v=minimax(s,!isO,depth+1);s[i]='';best=isO?Math.max(best,v):Math.min(best,v);}}
+    return best;
+  }
+  function aiMove(){
+    var bs=-99,bi=-1;
+    for(var i=0;i<9;i++){if(!b[i]){b[i]='O';var v=minimax(b,false,1);b[i]='';if(v>bs){bs=v;bi=i;}}}
+    return bi;
+  }
+  function render(){
+    var w=winner(b);
+    boardEl.innerHTML='';
+    for(var i=0;i<9;i++){
+      var c=document.createElement('button');
+      c.type='button';c.className='cell'+(b[i]?' '+b[i].toLowerCase():'')+(w&&w.l.indexOf(i)>-1?' w':'');
+      c.textContent=b[i]||'';
+      c.setAttribute('aria-label','Cell '+(i+1)+(b[i]?': '+b[i]:': empty'));
+      c.disabled=over||!!b[i];
+      (function(idx){c.addEventListener('click',function(){play(idx);});})(i);
+      boardEl.appendChild(c);
+    }
+  }
+  function finish(){
+    var w=winner(b);
+    over=!!w||full(b);
+    if(w)statusEl.textContent=w.p==='O'?'Minimax wins. It searched every game to get there.':'You won.';
+    else if(full(b))statusEl.textContent='Draw. That is the best a human can get.';
+    else statusEl.textContent='Your move.';
+  }
+  function play(i){
+    if(over||b[i])return;
+    b[i]='X';finish();
+    if(!over){var m=aiMove();if(m>-1)b[m]='O';finish();}
+    render();
+  }
+  function reset(){
+    b=['O','','','','X','','','',''];over=false;
+    statusEl.textContent='Your move.';render();
+  }
+  document.getElementById('reset').addEventListener('click',reset);
+  document.getElementById('year').textContent=new Date().getFullYear();
+  reset();
+})();
+</script>
 </body>
 </html>
