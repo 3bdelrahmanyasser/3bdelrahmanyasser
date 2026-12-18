@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Abdelrahman Yasser, AI student and Python developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1f1e"/>
+      <stop offset="1" stop-color="#0e3b38"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#43d3c5"/>
+      <stop offset="1" stop-color="#7be8b8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <g stroke="#43d3c5" stroke-opacity="0.10" stroke-width="1">
+    <path d="M0 80H1200M0 160H1200M0 240H1200"/>
+    <path d="M200 0V320M400 0V320M600 0V320M800 0V320M1000 0V320"/>
+  </g>
+  <g transform="translate(860 40)" fill="none" stroke="#43d3c5" stroke-width="3" stroke-linecap="round">
+    <rect x="0" y="0" width="270" height="240" rx="16" stroke-opacity="0.35"/>
+    <path d="M90 0V240M180 0V240M0 80H270M0 160H270" stroke-opacity="0.35"/>
+    <path d="M22 22L68 58M68 22L22 58" stroke="#43d3c5"/>
+    <circle cx="135" cy="120" r="24" stroke="#7be8b8"/>
+    <path d="M202 182L248 218M248 182L202 218" stroke="#43d3c5"/>
+    <circle cx="45" cy="120" r="24" stroke="#7be8b8" stroke-opacity="0.55"/>
+    <path d="M112 22L158 58M158 22L112 58" stroke="#43d3c5" stroke-opacity="0.55"/>
+  </g>
+  <text x="70" y="120" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#7be8b8" letter-spacing="3">HELLO, I'M</text>
+  <text x="70" y="188" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="68" font-weight="700" fill="#ffffff">Abdelrahman Yasser</text>
+  <rect x="70" y="208" width="140" height="5" rx="2.5" fill="url(#ac)"/>
+  <text x="70" y="256" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" fill="#cfe9e6">AI Student  ·  Python &amp; Django Developer</text>
+</svg>
