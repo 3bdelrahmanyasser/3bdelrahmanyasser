@@ -51,7 +51,7 @@ Full-Stack Development, and Software Engineering.
 A Django-based e-commerce application with authentication,
 shopping cart, orders, reviews, and PostgreSQL.
 
- [View Project](https://github.com/abdelrahman-ak/ai-ecommerce)
+ [View Project](https://github.com/3bdelrahmanyasser/ai-ecommerce)
 
 **Tech:** Python • Django • PostgreSQL • HTML • CSS
 
@@ -62,7 +62,7 @@ shopping cart, orders, reviews, and PostgreSQL.
 A Tic-Tac-Toe game built with Python using the
 **Minimax Algorithm** to create an intelligent AI opponent.
 
- [View Project](https://github.com/abdelrahman-ak/XO.Minimax)
+ [View Project](https://github.com/3bdelrahmanyasser/XO.Minimax)
 
 **Tech:** Python • Minimax • Algorithms
 
@@ -91,7 +91,7 @@ A Tic-Tac-Toe game built with Python using the
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelrahman-yasser-89532b401/)
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abdelrahman-ak)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/3bdelrahmanyasser)
 
 ---
 
